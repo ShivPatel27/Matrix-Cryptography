@@ -1,6 +1,6 @@
 🔐 Matrix Cryptography - 1
 
-This project demonstrates a simple implementation of matrix-based encryption and decryption using Python and NumPy.
+This project was done by me in the first year of my undergrad that demonstrates a simple implementation of matrix-based encryption and decryption using Python and NumPy.
 It is inspired by classical cryptographic systems like the Hill Cipher, but extended to operate on arbitrary matrix sizes with random key matrices.
 
 📘 Overview
